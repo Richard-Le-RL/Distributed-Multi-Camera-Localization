@@ -1,5 +1,3 @@
-@@ -1 +1,36 @@
-# Distributed-Multi-Camera-Localization
 # Distributed-Multi-Camera-Localization
 
 Motivation:
