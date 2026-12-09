@@ -1,0 +1,20 @@
+{
+    "dataset_src": "gmvd",
+    "dataset_trg": "multiviewx",
+    "data_path_src": "/data/GMVD",
+    "data_path_trg": "/data/MultiviewX",
+    "train_viz": true,
+    "uda": false,
+    "pretrained": true,
+    "dropview": true,
+    "mvaug": false,
+    "epochs": 20,
+    "avgpool": true,
+    "gmvd2multiviewx": true,
+    "varying_cls_thres": true,
+    "test_ema": true,
+    "persp_sup": false,
+    "gmvd_csv": "scene1_config2.csv",
+    "rom3d": true,
+    "log_interval": 100
+}
