@@ -34,3 +34,8 @@ References:
 (https://link.springer.com/article/10.1007/s00138-025-01764-y)
 - WILDTRACK: A Multi-camera HD Dataset for Dense Unscripted Pedestrian Detection
 (https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8578626)
+
+Datasets Used:
+- Wildtrack: https://www.epfl.ch/labs/cvlab/data/data-wildtrack/
+- MultiviewX: https://github.com/hou-yz/MVDet?tab=readme-ov-file#multiviewx-dataset
+- GMVD: https://github.com/jeetv/GMVD_dataset
