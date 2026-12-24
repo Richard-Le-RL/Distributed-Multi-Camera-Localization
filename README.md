@@ -30,7 +30,7 @@ Project Timeline:
 - Week 5: Test and Debug
 
 References: 
-- VUDA: Unsupervised Domain Adaptation for Multi-view Pedestrian Detection
+- MVUDA: Unsupervised Domain Adaptation for Multi-view Pedestrian Detection
 (https://link.springer.com/article/10.1007/s00138-025-01764-y)
 - WILDTRACK: A Multi-camera HD Dataset for Dense Unscripted Pedestrian Detection
 (https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8578626)
